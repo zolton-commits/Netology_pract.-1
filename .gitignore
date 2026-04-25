@@ -1,0 +1,11 @@
+gitignore
+# Игнорировать папку tmp и всё внутри
+tmp/
+
+# Файлы с суффиксами _old, _backup
+*_old
+*_backup
+
+# Системные файлы
+Thumbs.db
+.DS_Store
